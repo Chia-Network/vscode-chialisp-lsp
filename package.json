@@ -162,28 +162,25 @@
         "vscode-languageclient": "^11.0.0"
     },
     "devDependencies": {
-        "@stylistic/eslint-plugin": "^5.10.0",
-        "@types/glob": "^9.0.0",
         "@types/mocha": "^10.0.10",
-        "@types/node": "26.6.6",
+        "@types/node": "26.6.11",
         "@types/vscode": "^1.144.0",
-        "@typescript-eslint/eslint-plugin": "^8.72.1",
-        "@typescript-eslint/parser": "^8.71.2",
+        "@typescript-eslint/eslint-plugin": "^8.75.0",
+        "@typescript-eslint/parser": "^8.75.0",
         "@vscode/test-electron": "^3.1.0",
-        "@vscode/vsce": "4.1.0",
-        "eslint": "^10.14.0",
-        "glob": "^14.0.3",
+        "@vscode/vsce": "4.1.1",
+        "eslint": "^10.16.0",
         "mocha": "^12.0.3",
         "typescript": "^5.9.3",
         "vscode-oniguruma": "^2.0.1",
-        "vscode-textmate": "^9.3.2",
-        "webpack": "^5.111.1",
-        "webpack-cli": "^7.2.3"
-    },
-    "resolutions": {
-        "serialize-javascript": "^7.1.4"
+        "vscode-textmate": "^9.4.1",
+        "webpack": "^5.113.0",
+        "webpack-cli": "^7.3.3"
     },
     "overrides": {
-        "minimatch": ">=11.0.1"
+        "minimatch": "^11.0.8",
+        "mocha": {
+            "glob": "^14.0.9"
+        }
     }
 }

@@ -2,7 +2,7 @@
 // directly so the test runner works under Node16 CJS resolution.
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const Mocha = require('mocha/lib/mocha.cjs');
-import {glob} from 'glob';
+import * as fs from 'fs';
 import * as path from 'path';
 
 export function run(): Promise<void> {
@@ -14,23 +14,18 @@ export function run(): Promise<void> {
 
 	const testsRoot = __dirname;
 
-	return new Promise((c, e) => {
-		glob('**/**.test.js', { cwd: testsRoot }).then((files: string[]) => {
-			// Add files to the test suite
-			files.forEach((f: string) => mocha.addFile(path.resolve(testsRoot, f)));
+	for (const f of fs.readdirSync(testsRoot, { recursive: true, encoding: 'utf8' })) {
+		if (f.endsWith('.test.js')) {
+			mocha.addFile(path.resolve(testsRoot, f));
+		}
+	}
 
-			try {
-				// Run the mocha test
-				mocha.run((failures: number) => {
-					if (failures > 0) {
-						e(new Error(`${failures} tests failed.`));
-					} else {
-						c();
-					}
-				});
-			} catch (err) {
-				console.error(err);
-				e(err);
+	return new Promise((c, e) => {
+		mocha.run((failures: number) => {
+			if (failures > 0) {
+				e(new Error(`${failures} tests failed.`));
+			} else {
+				c();
 			}
 		});
 	});
