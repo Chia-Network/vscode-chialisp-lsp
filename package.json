@@ -163,7 +163,6 @@
     },
     "devDependencies": {
         "@stylistic/eslint-plugin": "^5.10.0",
-        "@types/glob": "^9.0.0",
         "@types/mocha": "^10.0.10",
         "@types/node": "26.6.6",
         "@types/vscode": "^1.144.0",
@@ -172,7 +171,6 @@
         "@vscode/test-electron": "^3.1.0",
         "@vscode/vsce": "4.1.0",
         "eslint": "^10.14.0",
-        "glob": "^14.0.3",
         "mocha": "^12.0.3",
         "typescript": "^5.9.3",
         "vscode-oniguruma": "^2.0.1",
