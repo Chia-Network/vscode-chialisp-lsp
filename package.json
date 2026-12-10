@@ -178,10 +178,10 @@
         "webpack": "^5.111.1",
         "webpack-cli": "^7.2.3"
     },
-    "resolutions": {
-        "serialize-javascript": "^7.1.4"
-    },
     "overrides": {
-        "minimatch": ">=11.0.1"
+        "minimatch": "^11.0.8",
+        "mocha": {
+            "glob": "^14.0.9"
+        }
     }
 }
