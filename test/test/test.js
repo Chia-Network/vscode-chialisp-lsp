@@ -1,5 +1,4 @@
 // Require modules used in the logic below
-const jasmine = require('jasmine');
 const os = require('os');
 const fs = require('fs');
 const path = require('path');
@@ -62,10 +61,10 @@ let login = async function() {
     await driver.setPermission('clipboard-write', 'granted');
 };
 
-// Configure Jasmine's timeout value to account for longer tests.
+// Configure the test timeout to account for longer tests.
 // Adjust this value if you find our tests failing due to timeouts.
-jasmine.DEFAULT_TIMEOUT_INTERVAL = 1200 * 1000;
-jest.setTimeout(jasmine.DEFAULT_TIMEOUT_INTERVAL);
+const TIMEOUT = 1200 * 1000;
+jest.setTimeout(TIMEOUT);
 
 async function rightClick(element) {
     const actions = driver.actions({async: true});
