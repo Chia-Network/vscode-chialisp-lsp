@@ -159,12 +159,12 @@
         "test": "node ./out/test/runTest.js"
     },
     "dependencies": {
-        "vscode-languageclient": "^11.0.0"
+        "vscode-languageclient": "^12.0.0"
     },
     "devDependencies": {
         "@types/mocha": "^10.0.10",
         "@types/node": "26.6.11",
-        "@types/vscode": "^1.144.0",
+        "@types/vscode": "^1.146.0",
         "@typescript-eslint/eslint-plugin": "^8.75.0",
         "@typescript-eslint/parser": "^8.75.0",
         "@vscode/test-electron": "^3.1.0",
