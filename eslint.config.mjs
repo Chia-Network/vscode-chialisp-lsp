@@ -1,6 +1,5 @@
 import typescriptEslint from "@typescript-eslint/eslint-plugin";
 import tsParser from "@typescript-eslint/parser";
-import stylistic from '@stylistic/eslint-plugin'
 
 export default [
     {
@@ -13,7 +12,6 @@ export default [
     {
     plugins: {
         "@typescript-eslint": typescriptEslint,
-        "@stylistic": stylistic,
     },
 
     languageOptions: {
